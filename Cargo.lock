@@ -162,8 +162,8 @@ dependencies = [
 
 [[package]]
 name = "vyges-events"
-version = "0.1.56"
-source = "git+https://github.com/vyges-tools/events.git?branch=main#6b8d97d1735a4ab139737e208a982f50bfdb119d"
+version = "0.1.57"
+source = "git+https://github.com/vyges-tools/events.git?branch=main#6a821f04a32071c278d50a6b4b81e76e49a1fd5e"
 dependencies = [
  "libc",
  "serde",
