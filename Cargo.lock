@@ -153,7 +153,7 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
 name = "vyges-char"
-version = "0.1.56"
+version = "0.1.57"
 dependencies = [
  "vyges-events",
  "vyges-loom",
@@ -163,7 +163,7 @@ dependencies = [
 [[package]]
 name = "vyges-events"
 version = "0.1.56"
-source = "git+https://github.com/vyges-tools/events.git?branch=main#fbeaba52516c5a210cf37648edd1327f28596420"
+source = "git+https://github.com/vyges-tools/events.git?branch=main#6b8d97d1735a4ab139737e208a982f50bfdb119d"
 dependencies = [
  "libc",
  "serde",
@@ -172,8 +172,8 @@ dependencies = [
 
 [[package]]
 name = "vyges-loom"
-version = "0.1.56"
-source = "git+https://github.com/vyges-tools/loom?branch=main#743d6adf0af62b080b897587be286e28bcc7de6a"
+version = "0.1.57"
+source = "git+https://github.com/vyges-tools/loom?branch=main#0106a0cbbaaed5dab5f2627483cc966ddd6c0266"
 dependencies = [
  "miniz_oxide",
  "regex",
